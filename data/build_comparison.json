@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "analyzed_build": {
+    "exe_sha256": "6C4721273C1387319E31F9B74D7314C66CA017C100173DD5EE34C5CA993CD1B1",
+    "decompiled_sha256": "71e2fbf298159d906751add25cc59d253f9f7bf924553912eb79511151046840"
+  },
+  "current_build": {
+    "exe_sha256": "cf0a413c0f70ef7b0e9a9be536547e25c545dc2a9c2d057d75782c05010a3316",
+    "decompiled_sha256": "30733069e86231164480a25fd2ef63a6ba5e35a5687fec3f24af8bb9c81e286d",
+    "tool": "Ghidra 12.2-20261016 headless, ExportDecompiled.java",
+    "functions_exported": 9933
+  },
+  "dispatcher": {
+    "old": {
+      "function": "FUN_004bfc40",
+      "address": "0x004bfc40",
+      "start_line": 144160,
+      "case_count": 140,
+      "unique_case_count": 140
+    },
+    "current": {
+      "function": "FUN_004bfc40",
+      "address": "0x004bfc40",
+      "start_line": 144148,
+      "case_count": 140,
+      "unique_case_count": 140
+    },
+    "case_sets_equal": true
+  },
+  "handlers": {
+    "old_opcodes": 176,
+    "current_opcodes": 176,
+    "common_opcodes": 176,
+    "same_handler_symbol": 176,
+    "identical_observed_reads": 176,
+    "remaining_without_definition": [
+      {
+        "opcode": "0x0f60",
+        "handler": "FUN_004b1a40"
+      },
+      {
+        "opcode": "0x0f7e",
+        "handler": "FUN_004b0640"
+      }
+    ],
+    "differences": []
+  },
+  "conclusion": "The S2C dispatch and direct accesses observed in the 176 defined handlers are identical between the two builds. This does not prove that every payload is identical, only that the analyzed layer matches."
+}

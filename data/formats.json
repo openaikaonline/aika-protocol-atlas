@@ -1,0 +1,508 @@
+{
+  "schema_version": 1,
+  "conventions": {
+    "offset_zero": "first byte of the decrypted packet",
+    "endianness": "little-endian",
+    "types": "u8/u16/u32/u64 are unsigned integers; i8/i16/i32/i64 are signed; bytes[N] is reserved; char[N] is fixed-size text; float32 is IEEE-754.",
+    "header": "Every payload format starts after the shared 12-byte header. Offsets in the tables are absolute in the packet."
+  },
+  "formats": [
+    {
+      "id": "frame",
+      "title": "Wire frame (common header)",
+      "summary": "Stream magic and the shared 12-byte header used by S2C and C2S.",
+      "opcodes": [],
+      "direction": ["S2C", "C2S"],
+      "status": "confirmed-static",
+      "completeness": "full",
+      "total_size": null,
+      "limits": {
+        "stream_magic": "0x1F11F311 (wire bytes 11 F3 11 1F)",
+        "min_size": 12,
+        "max_size_recv": 24576,
+        "max_size_send": 24575
+      },
+      "fields": [
+        {
+          "offset": 0,
+          "size": 2,
+          "type": "u16",
+          "name": "Size",
+          "source": "client+reference",
+          "notes": "Total frame size including the header. Accepted range: 0x000C..0x6000 on receive and 0x000C..0x5FFF on send."
+        },
+        {
+          "offset": 2,
+          "size": 1,
+          "type": "u8",
+          "name": "ChkSum",
+          "source": "client+reference",
+          "notes": "Written by framing: (sum of encrypted words - sum of plaintext words) & 0xFF."
+        },
+        {
+          "offset": 3,
+          "size": 1,
+          "type": "u8",
+          "name": "Key",
+          "source": "client+reference",
+          "notes": "Selector for the transform table. The client avoids repeating the previous key."
+        },
+        {
+          "offset": 4,
+          "size": 2,
+          "type": "u16",
+          "name": "Index",
+          "source": "client+reference",
+          "notes": "Session/entity index. The exact semantics are still PROBABLE; do not treat it as a proven character ID."
+        },
+        {
+          "offset": 6,
+          "size": 2,
+          "type": "u16",
+          "name": "Code",
+          "source": "client+reference",
+          "notes": "Opcode. This is the field read by the dispatcher and switch."
+        },
+        {
+          "offset": 8,
+          "size": 4,
+          "type": "u32",
+          "name": "Time",
+          "source": "client+reference",
+          "notes": "Sender timestamp. Millisecond units are PROBABLE; the client uses this field when adjusting time."
+        }
+      ],
+      "notes": [
+        "The first four bytes stay plaintext; the positional transform acts on 32-bit words starting at offset 4.",
+        "The Size field is never encrypted. A receiver can therefore delimit the next frame before authenticating the transform.",
+        "The magic prefix appears at the start of the game stream and is checked by the client's receive parser. The runtime currently uses different decoders for send and receive; this is a dynamic-validation item, not a new protocol rule."
+      ],
+      "evidence": [
+        "Client decompilation (build 6c472127): parser reads Size/ChkSum/Key and verifies the magic prefix.",
+        "Client decompilation (build 6c472127): send framing writes Size/ChkSum/Key and transforms the words.",
+        "Client decompilation (build 6c472127): FUN_004bfc40 reads the opcode at msg+6.",
+        "Independent reference: cpp-aspnet reference server protocol document, Packet header section.",
+        "Runtime: aika-runtime network codec, PacketHeader and decrypt/encrypt."
+      ]
+    },
+    {
+      "id": "login-request-0086-c2s",
+      "title": "Login request 0x0086 (C2S)",
+      "summary": "16-byte message built by the client on the login connection.",
+      "opcodes": ["0x0086"],
+      "direction": ["C2S"],
+      "status": "confirmed-static",
+      "completeness": "full",
+      "total_size": 16,
+      "fields": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "name": "AccountRef",
+          "source": "client",
+          "notes": "Receives the client value at DAT_0319a0cc. The exact meaning (account, login index or token) is not proven; the name is descriptive."
+        }
+      ],
+      "notes": [
+        "Before framing, the client sets Size=0x10, Code=0x0086, Index=0, Time=0 and writes AccountRef at offset 0xC.",
+        "FUN_00464ee0 overwrites Time with the local timer (DAT_0323cd4c), calculates ChkSum/Key, keeps Size=0x0010 and encrypts words from offset 4. The builder's Time=0 never reaches the wire.",
+        "The same opcode also has an S2C login handler that treats 0x0086 as an error/disconnect and does not read a payload. Direction and role are distinct."
+      ],
+      "evidence": [
+        "Client decompilation (build 6c472127): login send block sets Size=0x10, Code=0x86, Index=0, Time=0 and AccountRef.",
+        "Client decompilation (build 6c472127): FUN_005a9810 handles S2C 0x86 as an error/disconnect.",
+        "Opcode catalog: 0x0086, verified sender FUN_005a6880."
+      ]
+    },
+    {
+      "id": "login-response-0082-s2c",
+      "title": "Login response 0x0082 (S2C)",
+      "summary": "Response read by the login dispatcher; reference field names remain hypotheses.",
+      "opcodes": ["0x0082"],
+      "direction": ["S2C"],
+      "status": "confirmed-static",
+      "completeness": "partial",
+      "total_size": 28,
+      "fields": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "name": "AccountRef",
+          "source": "client+reference",
+          "notes": "The client stores this value in DAT_0319a0cc. The reference names it Index."
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "u32",
+          "name": "TimeValue",
+          "source": "client+reference",
+          "notes": "The client copies it to DAT_0323efe4. The reference names it Time; units are unconfirmed."
+        },
+        {
+          "offset": 20,
+          "size": 4,
+          "type": "u32",
+          "name": "NationHypothesis",
+          "source": "reference",
+          "notes": "The reference calls this Nation. The inspected client handler does not read this offset; verify before use."
+        },
+        {
+          "offset": 24,
+          "size": 1,
+          "type": "i8",
+          "name": "ResultCode",
+          "source": "client+reference",
+          "notes": "The client reads a signed char and tests ranges. The reference reserves a DWORD from this offset."
+        },
+        {
+          "offset": 25,
+          "size": 1,
+          "type": "i8",
+          "name": "Value19",
+          "source": "client",
+          "notes": "The client reads a signed char and stores it in the login object. Meaning (possibly nation or group) remains a hypothesis."
+        },
+        {
+          "offset": 26,
+          "size": 2,
+          "type": "bytes[2]",
+          "name": "Reserved",
+          "source": "reference",
+          "notes": "Padding to complete the reserved DWORD in the reference layout."
+        }
+      ],
+      "notes": [
+        "The login handler reads offsets 0xC, 0x10, 0x18 and 0x19. The 28-byte reference layout is compatible with that access, but does not prove every name.",
+        "The login connection is closed after the response in the observed flow."
+      ],
+      "evidence": [
+        "Client decompilation (build 6c472127): login dispatcher reads +0xC, +0x10, +0x18 and +0x19.",
+        "Reference: cpp-aspnet ResponseLoginPacket (Index, Time, Nation, reserved).",
+        "Opcode catalog: 0x0082, handler FUN_005a9810."
+      ]
+    },
+    {
+      "id": "chat-0f86-s2c",
+      "title": "Chat 0x0F86 (S2C)",
+      "summary": "Chat message with type, subtype, color, nickname and text.",
+      "opcodes": ["0x0F86"],
+      "direction": ["S2C"],
+      "status": "confirmed-static",
+      "completeness": "full",
+      "total_size": 168,
+      "fields": [
+        {
+          "offset": 12,
+          "size": 1,
+          "type": "u8",
+          "name": "ChatType",
+          "source": "client+reference",
+          "notes": "The handler switches on this byte. The reference declares a WORD enum; this layout keeps the client-proven byte and separates the next byte."
+        },
+        {
+          "offset": 13,
+          "size": 1,
+          "type": "u8",
+          "name": "Unknown13",
+          "source": "reference",
+          "notes": "Second byte of the reference WORD enum; not read by the inspected handler."
+        },
+        {
+          "offset": 14,
+          "size": 2,
+          "type": "u16",
+          "name": "SubType",
+          "source": "client",
+          "notes": "Read as a WORD when ChatType is 6. In the reference layout this range is part of reserved bytes."
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "bytes[4]",
+          "name": "Reserved10",
+          "source": "reference",
+          "notes": "Remaining bytes of the six reserved bytes in the reference layout."
+        },
+        {
+          "offset": 20,
+          "size": 4,
+          "type": "u32",
+          "name": "Color",
+          "source": "client+reference",
+          "notes": "ARGB color in the client (for example 0xFFFF99FF); the handler selects and compares colors."
+        },
+        {
+          "offset": 24,
+          "size": 16,
+          "type": "char[16]",
+          "name": "Nickname",
+          "source": "client+reference",
+          "notes": "Normally NUL-terminated. The handler writes NUL at +0x26 before processing."
+        },
+        {
+          "offset": 40,
+          "size": 128,
+          "type": "char[128]",
+          "name": "Message",
+          "source": "client+reference",
+          "notes": "NUL-terminated text. The handler forces NUL at +0xA6 and rejects long messages in the inspected path."
+        }
+      ],
+      "notes": [
+        "The handler reads +0x4 (Index), +0xC, +0xE, +0x14, +0x18 (nickname) and +0x28 (message).",
+        "The C++ reference layout has 168 bytes: Header(12) + ChatType WORD(2) + reserved[6] + Color(4) + Nickname[16] + ChatText[128].",
+        "SubType at +0xE overlaps reserved bytes in the reference layout. The client read wins for the offset; the page keeps the difference visible."
+      ],
+      "evidence": [
+        "Client decompilation (build 6c472127): handler reads +0x4, +0xC, +0xE, +0x14, +0x18, +0x28 and writes NUL at +0x26/+0xA6.",
+        "Reference: cpp-aspnet PacketChat.",
+        "Opcode catalog: 0x0F86, handler FUN_004a0440."
+      ]
+    },
+    {
+      "id": "skills-level-0107-s2c",
+      "title": "Skill levels 0x0107 (S2C)",
+      "summary": "Sixty skill levels, skill points and one unknown WORD.",
+      "opcodes": ["0x0107"],
+      "direction": ["S2C"],
+      "status": "confirmed-static",
+      "completeness": "full",
+      "total_size": 136,
+      "fields": [
+        {
+          "offset": 12,
+          "size": 120,
+          "type": "u16[60]",
+          "name": "Skills",
+          "source": "client+reference",
+          "notes": "The client copies 0x1E DWORDs (120 bytes) from this offset into skill state."
+        },
+        {
+          "offset": 132,
+          "size": 2,
+          "type": "u16",
+          "name": "SkillPoints",
+          "source": "client+reference",
+          "notes": "Read by the handler at +0x84."
+        },
+        {
+          "offset": 134,
+          "size": 2,
+          "type": "u16",
+          "name": "Reserved",
+          "source": "reference",
+          "notes": "Reserved field from the reference layout."
+        }
+      ],
+      "notes": [
+        "The client also reads +0x4 (Index) and +0x84; reference and handler agree on the 136-byte total.",
+        "The per-slot skill interpretation comes from the reference and UI use; the client proves the 120-byte copy."
+      ],
+      "evidence": [
+        "Client decompilation (build 6c472127): copies 0x1E DWORDs from +0xC and reads +0x84.",
+        "Reference: cpp-aspnet PacketCharacterSkillsLevel.",
+        "Opcode catalog: 0x0107, handler FUN_004a7a60."
+      ]
+    },
+    {
+      "id": "entity-effect-010d-s2c",
+      "title": "Entity effect 0x010D (S2C)",
+      "summary": "Entity identifier and effect identifier, both DWORDs.",
+      "opcodes": ["0x010D"],
+      "direction": ["S2C"],
+      "status": "confirmed-static",
+      "completeness": "full",
+      "total_size": 20,
+      "fields": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "name": "EntityIndex",
+          "source": "client+reference",
+          "notes": "The handler looks up this entity ID at +0xC and treats the local ID (DAT_0323db80 + 0x3B88) specially."
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "u32",
+          "name": "Effect",
+          "source": "client+reference",
+          "notes": "The handler compares +0x10 with 1 and passes the value to FUN_005fad90; the reference calls it Effect."
+        }
+      ],
+      "notes": [
+        "The handler reads both DWORDs. For the local ID it treats value 1 as a UI special case; for other entities it passes +0x10 to the effect routine.",
+        "Reference PacketEntityEffect is 12 + 4 + 4 = 20 bytes and agrees with the client offsets."
+      ],
+      "evidence": [
+        "Client decompilation (build 6c472127): reads +0xC as entity ID and +0x10 as effect value.",
+        "Client decompilation (build 6c472127): passes the DWORD at +0x10 to FUN_005fad90.",
+        "Reference: cpp-aspnet PacketEntityEffect.",
+        "Opcode catalog: 0x010D, handler FUN_004a4910."
+      ]
+    },
+    {
+      "id": "character-level-0108-s2c",
+      "title": "Character level and experience 0x0108 (S2C)",
+      "summary": "Confirmed prefix plus extra fields read by the client that do not fit the reference layout.",
+      "opcodes": ["0x0108"],
+      "direction": ["S2C"],
+      "status": "confirmed-static",
+      "completeness": "partial",
+      "total_size": null,
+      "observed_min_size": 40,
+      "fields": [
+        {
+          "offset": 12,
+          "size": 2,
+          "type": "u16",
+          "name": "Level",
+          "source": "client+reference",
+          "notes": "Read at +0xC and compared with the previous level to trigger a UI update."
+        },
+        {
+          "offset": 14,
+          "size": 2,
+          "type": "u16",
+          "name": "Reserved0E",
+          "source": "reference",
+          "notes": "Reserved field in the reference; not identified in the inspected client handler."
+        },
+        {
+          "offset": 16,
+          "size": 8,
+          "type": "u64",
+          "name": "Experience",
+          "source": "client+reference",
+          "notes": "The client reads DWORDs at +0x10 and +0x14 into a 64-bit value; the reference calls it ExpPoints."
+        },
+        {
+          "offset": 24,
+          "size": 2,
+          "type": "u16",
+          "name": "Extra18",
+          "source": "client",
+          "notes": "WORD read at +0x18 and stored in state; meaning unknown."
+        },
+        {
+          "offset": 32,
+          "size": 4,
+          "type": "u32",
+          "name": "Extra20",
+          "source": "client",
+          "notes": "DWORD read at +0x20; meaning unknown."
+        },
+        {
+          "offset": 36,
+          "size": 4,
+          "type": "u32",
+          "name": "Extra24",
+          "source": "client",
+          "notes": "DWORD read at +0x24; meaning unknown."
+        }
+      ],
+      "notes": [
+        "The reference layout covers only Level, a reserved WORD and ExpPoints (24 bytes total). The client handler also reads +0x18, +0x20 and +0x24, so the real packet is larger than the reference layout.",
+        "The total size is not proven. The minimum for these reads is 40 bytes; bytes from +0x1A to +0x1F were not identified."
+      ],
+      "evidence": [
+        "Client decompilation (build 6c472127): reads +0x10, +0x14, +0xC, +0x18, +0x20 and +0x24.",
+        "Reference: cpp-aspnet PacketCharacterLevel.",
+        "Opcode catalog: 0x0108, handler FUN_004a9780."
+      ]
+    },
+    {
+      "id": "refresh-gold-0312-s2c",
+      "title": "Gold refresh 0x0312 (S2C)",
+      "summary": "Inventory and storage gold as 64-bit integers.",
+      "opcodes": ["0x0312"],
+      "direction": ["S2C"],
+      "status": "confirmed-static",
+      "completeness": "full",
+      "total_size": 32,
+      "fields": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "name": "Unknown0C",
+          "source": "reference",
+          "notes": "The reference calls this Unknow. The inspected client handler does not read this offset."
+        },
+        {
+          "offset": 16,
+          "size": 8,
+          "type": "u64",
+          "name": "InventoryGold",
+          "source": "client+reference",
+          "notes": "The client reads DWORDs +0x10 and +0x14 and stores them as inventory gold."
+        },
+        {
+          "offset": 24,
+          "size": 8,
+          "type": "u64",
+          "name": "StorageGold",
+          "source": "client+reference",
+          "notes": "The client reads DWORDs +0x18 and +0x1C and stores them as storage gold."
+        }
+      ],
+      "notes": [
+        "The handler reads +0x10, +0x14, +0x18 and +0x1C as four DWORDs, matching two little-endian 64-bit integers at +0x10 and +0x18.",
+        "The name RefreshMoneyPacket used in some catalogs is a hypothesis; the client confirms that the values feed money/gold state."
+      ],
+      "evidence": [
+        "Client decompilation (build 6c472127): four DWORDs at +0x10..+0x1C.",
+        "Reference: cpp-aspnet PacketRefreshGold.",
+        "Opcode catalog: 0x0312, handler FUN_004a6370."
+      ]
+    },
+    {
+      "id": "use-item-031d-c2s",
+      "title": "Use item 0x031D (C2S, reference)",
+      "summary": "Layout from the C++ reference server; the client confirms sends but not the field names.",
+      "opcodes": ["0x031D"],
+      "direction": ["C2S"],
+      "status": "reference-only",
+      "completeness": "reference",
+      "total_size": 24,
+      "fields": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "name": "TypeSlot",
+          "source": "reference",
+          "notes": "Reference field name; may represent the source container or slot type."
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "u32",
+          "name": "Slot",
+          "source": "reference",
+          "notes": "Reference field name; semantics not proven in the client."
+        },
+        {
+          "offset": 20,
+          "size": 4,
+          "type": "u32",
+          "name": "Type1",
+          "source": "reference",
+          "notes": "Reference field name; meaning unknown."
+        }
+      ],
+      "notes": [
+        "The client has 300 send sites with a resolved opcode overall; 0x031D appears at 20 sites and 13 sender functions in the catalog. That proves sends, not the layout.",
+        "The 24-byte layout comes from PacketUseItem in the C++ reference server. Treat it as a hypothesis to validate with a capture."
+      ],
+      "evidence": [
+        "Reference: cpp-aspnet PacketUseItem.",
+        "Opcode catalog: 0x031D (send_site_count=20, 13 sender functions)."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "analyzed_client": {
+    "name": "AIKA.exe",
+    "sha256": "6C4721273C1387319E31F9B74D7314C66CA017C100173DD5EE34C5CA993CD1B1",
+    "size": 3667888,
+    "arch": "x86 PE32",
+    "image_base": "0x00400000",
+    "decompiled_artifact": "AIKA.c (Ghidra decompilation)",
+    "decompiled_sha256": "71e2fbf298159d906751add25cc59d253f9f7bf924553912eb79511151046840"
+  },
+  "current_client": {
+    "observed_sha256": "CF0A413C0F70EF7B0E9A9BE536547E25C545DC2A9C2D057D75782C05010A3316",
+    "status": "reanalyzed-dispatch-and-direct-reads-equivalent",
+    "decompiled_artifact": "AIKA.c (Ghidra decompilation of the current build)",
+    "decompiled_sha256": "30733069e86231164480a25fd2ef63a6ba5e35a5687fec3f24af8bb9c81e286d",
+    "tool": "Ghidra 12.2-20261016 headless",
+    "comparison": "data/build_comparison.json",
+    "note": "The executable hash differs from build 6c472127, but the current client was decompiled. The dispatcher has the same 140 cases and the 176 defined handlers have the same symbols and direct reads. Full payloads and delegated helper functions still need confirmation."
+  },
+  "sources": [
+    {
+      "id": "client_decomp",
+      "kind": "primary-static",
+      "title": "AIKA.c decompiled with Ghidra - build 6c472127",
+      "artifact": "AIKA.c",
+      "sha256": "71e2fbf298159d906751add25cc59d253f9f7bf924553912eb79511151046840",
+      "use": "S2C switch, handlers, send routines, parser and dispatcher."
+    },
+    {
+      "id": "network_catalog",
+      "kind": "derived-static",
+      "title": "Reconciled opcode catalog from the static network analysis",
+      "artifact": "network_catalog.json",
+      "sha256": "8d122d444c71d71078ffc6bdc2bedeb081aeacb9286439f2f0cfa1a1114137f3",
+      "use": "Snapshot embedded in data/opcodes.json; contains the 270 final entries."
+    },
+    {
+      "id": "current_client_decomp",
+      "kind": "primary-static-current",
+      "title": "AIKA.c decompiled with Ghidra 12.2 - current build cf0a413c",
+      "artifact": "AIKA.c",
+      "sha256": "30733069e86231164480a25fd2ef63a6ba5e35a5687fec3f24af8bb9c81e286d",
+      "use": "Comparison of the dispatcher and direct handler reads in the current AIKA.exe."
+    },
+    {
+      "id": "reference_packets_cpp",
+      "kind": "reference-server",
+      "title": "Packets.h from the community C++ reference server",
+      "artifact": "Packets.h",
+      "sha256": "d394db90ae9a51733922771a4b71c8e370c74ebd8b9c69d857a2450af443a6f0",
+      "use": "Reference names, field types and packed layout sizes; not client proof."
+    },
+    {
+      "id": "reference_protocol_doc",
+      "kind": "reference-server",
+      "title": "Protocol guide from the community C++ reference server",
+      "artifact": "protocol.md",
+      "sha256": "4e18deb1dedc5fb178e70db4aaeb81606351eb17ea45a9a20d37401a0bc0738a",
+      "use": "Independent confirmation of the header and transform; layout hypotheses."
+    },
+    {
+      "id": "reference_packets_delphi",
+      "kind": "reference-server",
+      "title": "Packets.pas from the community Delphi reference server",
+      "artifact": "Packets.pas",
+      "sha256": "ddf5b1057129c105889f452b81d4c5c8e7d4d617efadb9687da62d5a0fffbc05",
+      "use": "184 packet-code records with fields and types; reference only, not client proof."
+    },
+    {
+      "id": "runtime_protocol",
+      "kind": "related-runtime",
+      "title": "aika-runtime network codec",
+      "repository": "https://github.com/openaikaonline/aika-runtime",
+      "upstream_path": "crates/aika-runtime/src/net/protocol.rs",
+      "sha256": "1d9a6681723d82311df4808f5835d52440b3ffd3dfb52fb6f19b95e006572c09",
+      "use": "Independent Rust implementation of PacketHeader/decrypt/encrypt."
+    },
+    {
+      "id": "runtime_stream",
+      "kind": "related-runtime",
+      "title": "aika-runtime incremental stream decoder",
+      "repository": "https://github.com/openaikaonline/aika-runtime",
+      "upstream_path": "crates/aika-runtime/src/net/stream.rs",
+      "sha256": "26cca85e94b12a334c91900629145d7de0b22a53efbd23a3ace45c8cf3f7d9c4",
+      "use": "TCP reassembly, 4096-byte event payload cap and header stripping."
+    },
+    {
+      "id": "runtime_network",
+      "kind": "related-runtime",
+      "title": "aika-runtime network instrumentation",
+      "repository": "https://github.com/openaikaonline/aika-runtime",
+      "upstream_path": "crates/aika-runtime/src/instrumentation/network.rs",
+      "sha256": "e0939a024dbba93dc116a24307409b714d67a0f4db57e2bfae020af89a178ffb",
+      "use": "net.send/net.recv events, copied payload bytes and pending in-game validation."
+    },
+    {
+      "id": "runtime_repo",
+      "kind": "related-repo",
+      "title": "aika-runtime",
+      "url": "https://github.com/openaikaonline/aika-runtime",
+      "use": "In-process runtime, instrumentation and Lua sandbox; not a protocol analyzer by itself."
+    },
+    {
+      "id": "toolkit_repo",
+      "kind": "related-repo",
+      "title": "aika-toolkit",
+      "url": "https://github.com/openaikaonline/aika-toolkit",
+      "use": "Asset inspection and conversion; does not decode network packets."
+    }
+  ]
+}

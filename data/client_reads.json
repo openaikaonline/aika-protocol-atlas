@@ -1,0 +1,6044 @@
+{
+  "schema_version": 1,
+  "source": "AIKA.c (Ghidra decompilation)",
+  "source_sha256": "71e2fbf298159d906751add25cc59d253f9f7bf924553912eb79511151046840",
+  "method": "direct dereference or pointer cast of the handler's last explicit parameter",
+  "opcodes": {
+    "0x0082": {
+      "handler": "FUN_005a9810",
+      "dispatcher": "FUN_005a9810",
+      "msg_param": "param_3",
+      "signature_line": 289080,
+      "body_start_line": 289082,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            289093
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            289117
+          ]
+        },
+        {
+          "offset": 24,
+          "size": 1,
+          "type": "char",
+          "access": "deref",
+          "lines": [
+            289096,
+            289103
+          ]
+        },
+        {
+          "offset": 25,
+          "size": 1,
+          "type": "char",
+          "access": "deref",
+          "lines": [
+            289118
+          ]
+        }
+      ]
+    },
+    "0x0086": {
+      "handler": "FUN_005a9810",
+      "dispatcher": "FUN_005a9810",
+      "msg_param": "param_3",
+      "signature_line": 289080,
+      "body_start_line": 289082,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            289093
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            289117
+          ]
+        },
+        {
+          "offset": 24,
+          "size": 1,
+          "type": "char",
+          "access": "deref",
+          "lines": [
+            289096,
+            289103
+          ]
+        },
+        {
+          "offset": 25,
+          "size": 1,
+          "type": "char",
+          "access": "deref",
+          "lines": [
+            289118
+          ]
+        }
+      ]
+    },
+    "0x0101": {
+      "handler": "FUN_0049e650",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 120648,
+      "body_start_line": 120650,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            120670
+          ]
+        }
+      ]
+    },
+    "0x0102": {
+      "handler": "FUN_0049fa40",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_1",
+      "signature_line": 121348,
+      "body_start_line": 121350,
+      "observations": []
+    },
+    "0x0103": {
+      "handler": "FUN_0049fd10",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 121501,
+      "body_start_line": 121503,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            121521,
+            121522
+          ]
+        },
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            121528,
+            121699,
+            121714
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            121521,
+            121522,
+            121553,
+            121563,
+            121571,
+            121587,
+            121650,
+            121687,
+            121689,
+            121707
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            121526,
+            121537,
+            121699,
+            121712
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            121715
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            121529,
+            121538,
+            121701
+          ]
+        },
+        {
+          "offset": 24,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            121606
+          ]
+        },
+        {
+          "offset": 24,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            121527,
+            121702,
+            121713
+          ]
+        },
+        {
+          "offset": 28,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            121588,
+            121605,
+            121624,
+            121641
+          ]
+        }
+      ]
+    },
+    "0x0107": {
+      "handler": "FUN_004a7a60",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 126853,
+      "body_start_line": 126855,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "pointer",
+          "lines": [
+            126874
+          ]
+        },
+        {
+          "offset": 132,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            126872
+          ]
+        }
+      ]
+    },
+    "0x0108": {
+      "handler": "FUN_004a9780",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_1",
+      "signature_line": 127973,
+      "body_start_line": 127975,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            127983
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            127981
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            127982
+          ]
+        },
+        {
+          "offset": 24,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            127984
+          ]
+        },
+        {
+          "offset": 32,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            127985
+          ]
+        },
+        {
+          "offset": 36,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            127986
+          ]
+        }
+      ]
+    },
+    "0x0109": {
+      "handler": "FUN_004a9c00",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 128134,
+      "body_start_line": 128136,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 8,
+          "type": "u64",
+          "access": "deref",
+          "lines": [
+            128146
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            128147
+          ]
+        },
+        {
+          "offset": 24,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            128148
+          ]
+        },
+        {
+          "offset": 26,
+          "size": 2,
+          "type": "i16",
+          "access": "deref",
+          "lines": [
+            128151
+          ]
+        },
+        {
+          "offset": 26,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            128149
+          ]
+        }
+      ]
+    },
+    "0x010a": {
+      "handler": "FUN_004a9d10",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 128174,
+      "body_start_line": 128176,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            128186
+          ]
+        },
+        {
+          "offset": 14,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            128187
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            128188
+          ]
+        },
+        {
+          "offset": 18,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            128189
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 8,
+          "type": "u64",
+          "access": "deref",
+          "lines": [
+            128190
+          ]
+        },
+        {
+          "offset": 28,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            128191
+          ]
+        },
+        {
+          "offset": 32,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            128207
+          ]
+        },
+        {
+          "offset": 32,
+          "size": 2,
+          "type": "i16",
+          "access": "deref",
+          "lines": [
+            128196,
+            128199,
+            128200
+          ]
+        },
+        {
+          "offset": 32,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            128197
+          ]
+        },
+        {
+          "offset": 34,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            128208
+          ]
+        },
+        {
+          "offset": 36,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            128194
+          ]
+        },
+        {
+          "offset": 40,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            128195
+          ]
+        },
+        {
+          "offset": 42,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            128192
+          ]
+        },
+        {
+          "offset": 46,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            128193
+          ]
+        },
+        {
+          "offset": 50,
+          "size": 2,
+          "type": "i16",
+          "access": "deref",
+          "lines": [
+            128216
+          ]
+        },
+        {
+          "offset": 52,
+          "size": 2,
+          "type": "i16",
+          "access": "deref",
+          "lines": [
+            128212
+          ]
+        }
+      ]
+    },
+    "0x010b": {
+      "handler": "FUN_004a9ea0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_3",
+      "signature_line": 128236,
+      "body_start_line": 128238,
+      "observations": []
+    },
+    "0x010c": {
+      "handler": "FUN_004adbe0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 130979,
+      "body_start_line": 130981,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 2,
+          "type": "i16",
+          "access": "deref",
+          "lines": [
+            130994
+          ]
+        },
+        {
+          "offset": 14,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            130996
+          ]
+        },
+        {
+          "offset": 15,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            130997
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            130998
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            130999
+          ]
+        }
+      ]
+    },
+    "0x010d": {
+      "handler": "FUN_004a4910",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 124504,
+      "body_start_line": 124506,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            124518
+          ]
+        },
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            124517
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            124519
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            124548
+          ]
+        }
+      ]
+    },
+    "0x010e": {
+      "handler": "FUN_004a39a0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 123883,
+      "body_start_line": 123885,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            123908
+          ]
+        }
+      ]
+    },
+    "0x010f": {
+      "handler": "FUN_004a4250",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_1",
+      "signature_line": 124168,
+      "body_start_line": 124170,
+      "observations": [
+        {
+          "offset": 148,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            124203
+          ]
+        },
+        {
+          "offset": 260,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            124182,
+            124210,
+            124211
+          ]
+        },
+        {
+          "offset": 260,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            124191
+          ]
+        },
+        {
+          "offset": 1708,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            124215
+          ]
+        },
+        {
+          "offset": 10024,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            124176,
+            124177
+          ]
+        }
+      ]
+    },
+    "0x0110": {
+      "handler": "FUN_004a4830",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_1",
+      "signature_line": 124460,
+      "body_start_line": 124462,
+      "observations": []
+    },
+    "0x0111": {
+      "handler": "FUN_004a4790",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 124431,
+      "body_start_line": 124433,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            124434
+          ]
+        }
+      ]
+    },
+    "0x0112": {
+      "handler": "FUN_004a43a0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 124230,
+      "body_start_line": 124232,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            124374
+          ]
+        },
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            124418
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            124420
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 1,
+          "type": "char",
+          "access": "deref",
+          "lines": [
+            124247
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            124389
+          ]
+        },
+        {
+          "offset": 24,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            124384
+          ]
+        },
+        {
+          "offset": 28,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            124385
+          ]
+        },
+        {
+          "offset": 32,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            124386
+          ]
+        },
+        {
+          "offset": 36,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            124397
+          ]
+        },
+        {
+          "offset": 40,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            124393
+          ]
+        },
+        {
+          "offset": 44,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            124394
+          ]
+        },
+        {
+          "offset": 48,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            124395
+          ]
+        },
+        {
+          "offset": 52,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            124405
+          ]
+        },
+        {
+          "offset": 56,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            124401
+          ]
+        },
+        {
+          "offset": 60,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            124402
+          ]
+        },
+        {
+          "offset": 64,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            124403
+          ]
+        },
+        {
+          "offset": 68,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            124413
+          ]
+        },
+        {
+          "offset": 72,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            124409
+          ]
+        },
+        {
+          "offset": 76,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            124410
+          ]
+        },
+        {
+          "offset": 80,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            124411
+          ]
+        },
+        {
+          "offset": 84,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            124255,
+            124383
+          ]
+        }
+      ]
+    },
+    "0x0115": {
+      "handler": "FUN_004a3ec0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 124048,
+      "body_start_line": 124050,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            124060
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            124061
+          ]
+        }
+      ]
+    },
+    "0x011b": {
+      "handler": "FUN_004a4f60",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 124824,
+      "body_start_line": 124826,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            124846,
+            124858
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            124876,
+            124877
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            124890
+          ]
+        }
+      ]
+    },
+    "0x011c": {
+      "handler": "FUN_004b36b0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 135351,
+      "body_start_line": 135353,
+      "observations": []
+    },
+    "0x011d": {
+      "handler": "FUN_004adc80",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 131020,
+      "body_start_line": 131022,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            131034
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            131036
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            131037
+          ]
+        }
+      ]
+    },
+    "0x0121": {
+      "handler": "FUN_004b4130",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 135883,
+      "body_start_line": 135885,
+      "observations": []
+    },
+    "0x0122": {
+      "handler": "FUN_004b3720",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 135376,
+      "body_start_line": 135378,
+      "observations": [
+        {
+          "offset": 56,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            135509
+          ]
+        }
+      ]
+    },
+    "0x0123": {
+      "handler": "FUN_004b3a80",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 135519,
+      "body_start_line": 135521,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            135537,
+            135542
+          ]
+        }
+      ]
+    },
+    "0x0125": {
+      "handler": "FUN_004b0660",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_1",
+      "signature_line": 133000,
+      "body_start_line": 133002,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            133036
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            133030
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            133031
+          ]
+        },
+        {
+          "offset": 24,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            133032
+          ]
+        },
+        {
+          "offset": 28,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            133043
+          ]
+        },
+        {
+          "offset": 32,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            133040
+          ]
+        },
+        {
+          "offset": 36,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            133041
+          ]
+        },
+        {
+          "offset": 40,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            133042
+          ]
+        },
+        {
+          "offset": 44,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            133050
+          ]
+        },
+        {
+          "offset": 48,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            133047
+          ]
+        },
+        {
+          "offset": 52,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            133048
+          ]
+        },
+        {
+          "offset": 56,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            133049
+          ]
+        },
+        {
+          "offset": 60,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            133057
+          ]
+        },
+        {
+          "offset": 64,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            133054
+          ]
+        },
+        {
+          "offset": 68,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            133055
+          ]
+        },
+        {
+          "offset": 72,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            133056
+          ]
+        }
+      ]
+    },
+    "0x0127": {
+      "handler": "FUN_0049fa70",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 121366,
+      "body_start_line": 121368,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            121373
+          ]
+        },
+        {
+          "offset": 14,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            121376
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            121377
+          ]
+        }
+      ]
+    },
+    "0x0128": {
+      "handler": "FUN_004ae4d0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 131403,
+      "body_start_line": 131405,
+      "observations": []
+    },
+    "0x012a": {
+      "handler": "FUN_004a2ba0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_1",
+      "signature_line": 123237,
+      "body_start_line": 123239,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            123243
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            123244
+          ]
+        }
+      ]
+    },
+    "0x012b": {
+      "handler": "FUN_004a28c0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 123130,
+      "body_start_line": 123132,
+      "observations": []
+    },
+    "0x012c": {
+      "handler": "FUN_00499f90",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_1",
+      "signature_line": 117920,
+      "body_start_line": 117922,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            117932
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            117933,
+            117968
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            117929
+          ]
+        },
+        {
+          "offset": 24,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            117930
+          ]
+        },
+        {
+          "offset": 28,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            117931
+          ]
+        },
+        {
+          "offset": 32,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            117940,
+            117975
+          ]
+        },
+        {
+          "offset": 36,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            117937,
+            117972
+          ]
+        },
+        {
+          "offset": 40,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            117938,
+            117973
+          ]
+        },
+        {
+          "offset": 44,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            117939,
+            117974
+          ]
+        },
+        {
+          "offset": 48,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            117947
+          ]
+        },
+        {
+          "offset": 48,
+          "size": 8,
+          "type": "u64",
+          "access": "deref",
+          "lines": [
+            117979
+          ]
+        },
+        {
+          "offset": 52,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            117944
+          ]
+        },
+        {
+          "offset": 56,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            117945
+          ]
+        },
+        {
+          "offset": 60,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            117946
+          ]
+        },
+        {
+          "offset": 64,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            117954
+          ]
+        },
+        {
+          "offset": 68,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            117951
+          ]
+        },
+        {
+          "offset": 72,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            117952
+          ]
+        },
+        {
+          "offset": 76,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            117953
+          ]
+        },
+        {
+          "offset": 80,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            117961
+          ]
+        },
+        {
+          "offset": 84,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            117958
+          ]
+        },
+        {
+          "offset": 88,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            117959
+          ]
+        },
+        {
+          "offset": 92,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            117960
+          ]
+        }
+      ]
+    },
+    "0x0130": {
+      "handler": "FUN_004ade70",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 131151,
+      "body_start_line": 131153,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            131170
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            131186,
+            131199
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 2,
+          "type": "i16",
+          "access": "deref",
+          "lines": [
+            131188,
+            131210,
+            131213,
+            131231,
+            131237,
+            131239
+          ]
+        },
+        {
+          "offset": 18,
+          "size": 2,
+          "type": "i16",
+          "access": "deref",
+          "lines": [
+            131190,
+            131201
+          ]
+        },
+        {
+          "offset": 18,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            131200
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            131194
+          ]
+        },
+        {
+          "offset": 24,
+          "size": 1,
+          "type": "char",
+          "access": "deref",
+          "lines": [
+            131176,
+            131180
+          ]
+        },
+        {
+          "offset": 42,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            131173
+          ]
+        }
+      ]
+    },
+    "0x0131": {
+      "handler": "FUN_004af1e0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 131988,
+      "body_start_line": 131990,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            131995
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            131996
+          ]
+        }
+      ]
+    },
+    "0x0132": {
+      "handler": "FUN_004cad30",
+      "dispatcher": "FUN_004cad30",
+      "msg_param": "param_2",
+      "signature_line": 154241,
+      "body_start_line": 154243,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "pointer",
+          "lines": [
+            154252
+          ]
+        }
+      ]
+    },
+    "0x0152": {
+      "handler": "FUN_004b2010",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 134250,
+      "body_start_line": 134252,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            134289,
+            134293
+          ]
+        },
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            134284
+          ]
+        },
+        {
+          "offset": 14,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            134295,
+            134299
+          ]
+        },
+        {
+          "offset": 14,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            134281
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            134301,
+            134305
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            134282
+          ]
+        },
+        {
+          "offset": 18,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            134307,
+            134311
+          ]
+        },
+        {
+          "offset": 18,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            134283
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            134313,
+            134317
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 8,
+          "type": "u64",
+          "access": "deref",
+          "lines": [
+            134288
+          ]
+        },
+        {
+          "offset": 22,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            134319,
+            134323
+          ]
+        }
+      ]
+    },
+    "0x0153": {
+      "handler": "FUN_004a9830",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 128004,
+      "body_start_line": 128006,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            128026
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            128028
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            128095
+          ]
+        }
+      ]
+    },
+    "0x0154": {
+      "handler": "FUN_004b2330",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 134426,
+      "body_start_line": 134428,
+      "observations": []
+    },
+    "0x0160": {
+      "handler": "FUN_004a33a0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 123596,
+      "body_start_line": 123598,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 1,
+          "type": "char",
+          "access": "deref",
+          "lines": [
+            123663,
+            123764
+          ]
+        },
+        {
+          "offset": 13,
+          "size": 1,
+          "type": "char",
+          "access": "deref",
+          "lines": [
+            123763
+          ]
+        },
+        {
+          "offset": 14,
+          "size": 1,
+          "type": "char",
+          "access": "deref",
+          "lines": [
+            123762
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            123669
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            123770
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            123616
+          ]
+        }
+      ]
+    },
+    "0x016b": {
+      "handler": "FUN_00405bc0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_3",
+      "signature_line": 3187,
+      "body_start_line": 3189,
+      "observations": []
+    },
+    "0x016d": {
+      "handler": "FUN_00405bc0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_3",
+      "signature_line": 3187,
+      "body_start_line": 3189,
+      "observations": []
+    },
+    "0x016e": {
+      "handler": "FUN_004a9ee0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 128255,
+      "body_start_line": 128257,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            128293
+          ]
+        },
+        {
+          "offset": 14,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            128296
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            128297
+          ]
+        },
+        {
+          "offset": 18,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            128298
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            128299
+          ]
+        },
+        {
+          "offset": 22,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            128300
+          ]
+        },
+        {
+          "offset": 24,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            128301
+          ]
+        },
+        {
+          "offset": 26,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            128302
+          ]
+        },
+        {
+          "offset": 28,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            128303
+          ]
+        },
+        {
+          "offset": 30,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            128304
+          ]
+        },
+        {
+          "offset": 32,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            128305
+          ]
+        },
+        {
+          "offset": 34,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            128306
+          ]
+        },
+        {
+          "offset": 36,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            128307
+          ]
+        },
+        {
+          "offset": 38,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            128308
+          ]
+        },
+        {
+          "offset": 40,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            128309
+          ]
+        },
+        {
+          "offset": 42,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            128310
+          ]
+        },
+        {
+          "offset": 44,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            128311
+          ]
+        }
+      ]
+    },
+    "0x016f": {
+      "handler": "FUN_004a9fd0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 128335,
+      "body_start_line": 128337,
+      "observations": []
+    },
+    "0x0170": {
+      "handler": "FUN_004aa080",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 128372,
+      "body_start_line": 128374,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            128395
+          ]
+        },
+        {
+          "offset": 14,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            128396
+          ]
+        }
+      ]
+    },
+    "0x017c": {
+      "handler": "FUN_00598dc0",
+      "dispatcher": "FUN_0058bdd0",
+      "msg_param": "param_2",
+      "signature_line": 278026,
+      "body_start_line": 278028,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 2,
+          "type": "i16",
+          "access": "deref",
+          "lines": [
+            278048
+          ]
+        }
+      ]
+    },
+    "0x017f": {
+      "handler": "FUN_0059a600",
+      "dispatcher": "FUN_0058bdd0",
+      "msg_param": "param_1",
+      "signature_line": 278921,
+      "body_start_line": 278923,
+      "observations": []
+    },
+    "0x018d": {
+      "handler": "FUN_0059c050",
+      "dispatcher": "FUN_0058bdd0",
+      "msg_param": "param_2",
+      "signature_line": 280131,
+      "body_start_line": 280133,
+      "observations": []
+    },
+    "0x018e": {
+      "handler": "FUN_0059c790",
+      "dispatcher": "FUN_0058bdd0",
+      "msg_param": "param_2",
+      "signature_line": 280355,
+      "body_start_line": 280357,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 2,
+          "type": "i16",
+          "access": "pointer",
+          "lines": [
+            280394
+          ]
+        }
+      ]
+    },
+    "0x0190": {
+      "handler": "FUN_0059d020",
+      "dispatcher": "FUN_0058bdd0",
+      "msg_param": "param_2",
+      "signature_line": 280749,
+      "body_start_line": 280751,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            280760,
+            280761
+          ]
+        }
+      ]
+    },
+    "0x0198": {
+      "handler": "FUN_0058d300",
+      "dispatcher": "FUN_0058bdd0",
+      "msg_param": "param_2",
+      "signature_line": 271199,
+      "body_start_line": 271201,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            271215
+          ]
+        }
+      ]
+    },
+    "0x0199": {
+      "handler": "FUN_005a2010",
+      "dispatcher": "FUN_0058bdd0",
+      "msg_param": "param_2",
+      "signature_line": 284214,
+      "body_start_line": 284216,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            284223
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            284224
+          ]
+        }
+      ]
+    },
+    "0x019c": {
+      "handler": "FUN_005a1f60",
+      "dispatcher": "FUN_0058bdd0",
+      "msg_param": "param_2",
+      "signature_line": 284154,
+      "body_start_line": 284156,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            284166,
+            284181
+          ]
+        }
+      ]
+    },
+    "0x019e": {
+      "handler": "FUN_0058cab0",
+      "dispatcher": "FUN_0058bdd0",
+      "msg_param": "param_2",
+      "signature_line": 270939,
+      "body_start_line": 270941,
+      "observations": [
+        {
+          "offset": 48,
+          "size": 1,
+          "type": "char",
+          "access": "deref",
+          "lines": [
+            270982,
+            270989
+          ]
+        },
+        {
+          "offset": 106,
+          "size": 2,
+          "type": "i16",
+          "access": "deref",
+          "lines": [
+            270993
+          ]
+        }
+      ]
+    },
+    "0x019f": {
+      "handler": "FUN_00668020",
+      "dispatcher": "FUN_0058bdd0",
+      "msg_param": "param_5",
+      "signature_line": 408243,
+      "body_start_line": 408246,
+      "observations": []
+    },
+    "0x01a0": {
+      "handler": "FUN_0058c3d0",
+      "dispatcher": "FUN_0058bdd0",
+      "msg_param": "param_2",
+      "signature_line": 270686,
+      "body_start_line": 270688,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            270700,
+            270721
+          ]
+        }
+      ]
+    },
+    "0x01a1": {
+      "handler": "FUN_0058c620",
+      "dispatcher": "FUN_0058bdd0",
+      "msg_param": "param_2",
+      "signature_line": 270820,
+      "body_start_line": 270822,
+      "observations": [
+        {
+          "offset": 28,
+          "size": 1,
+          "type": "char",
+          "access": "deref",
+          "lines": [
+            270924
+          ]
+        },
+        {
+          "offset": 29,
+          "size": 1,
+          "type": "char",
+          "access": "deref",
+          "lines": [
+            270892,
+            270895
+          ]
+        },
+        {
+          "offset": 30,
+          "size": 1,
+          "type": "char",
+          "access": "deref",
+          "lines": [
+            270897
+          ]
+        },
+        {
+          "offset": 32,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            270898
+          ]
+        },
+        {
+          "offset": 36,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            270886
+          ]
+        },
+        {
+          "offset": 40,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            270886
+          ]
+        },
+        {
+          "offset": 44,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            270888
+          ]
+        },
+        {
+          "offset": 48,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            270888
+          ]
+        },
+        {
+          "offset": 52,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            270907
+          ]
+        },
+        {
+          "offset": 52,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            270921
+          ]
+        },
+        {
+          "offset": 56,
+          "size": 2,
+          "type": "i16",
+          "access": "deref",
+          "lines": [
+            270900
+          ]
+        },
+        {
+          "offset": 58,
+          "size": 2,
+          "type": "i16",
+          "access": "deref",
+          "lines": [
+            270902
+          ]
+        },
+        {
+          "offset": 60,
+          "size": 4,
+          "type": "u32",
+          "access": "pointer",
+          "lines": [
+            270855
+          ]
+        },
+        {
+          "offset": 220,
+          "size": 1,
+          "type": "char",
+          "access": "deref",
+          "lines": [
+            270926
+          ]
+        },
+        {
+          "offset": 221,
+          "size": 1,
+          "type": "char",
+          "access": "deref",
+          "lines": [
+            270890
+          ]
+        },
+        {
+          "offset": 222,
+          "size": 1,
+          "type": "char",
+          "access": "deref",
+          "lines": [
+            270904
+          ]
+        }
+      ]
+    },
+    "0x01a2": {
+      "handler": "FUN_0058c550",
+      "dispatcher": "FUN_0058bdd0",
+      "msg_param": "param_2",
+      "signature_line": 270773,
+      "body_start_line": 270775,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            270783
+          ]
+        }
+      ]
+    },
+    "0x01a3": {
+      "handler": "FUN_00424b70",
+      "dispatcher": "FUN_0058bdd0",
+      "msg_param": "param_3",
+      "signature_line": 26685,
+      "body_start_line": 26687,
+      "observations": []
+    },
+    "0x01a5": {
+      "handler": "FUN_004cad30",
+      "dispatcher": "FUN_0058bdd0",
+      "msg_param": "param_2",
+      "signature_line": 154241,
+      "body_start_line": 154243,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "pointer",
+          "lines": [
+            154252
+          ]
+        }
+      ]
+    },
+    "0x01aa": {
+      "handler": "FUN_0059dc30",
+      "dispatcher": "FUN_0058bdd0",
+      "msg_param": "param_2",
+      "signature_line": 281149,
+      "body_start_line": 281151,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            281160
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            281161
+          ]
+        }
+      ]
+    },
+    "0x01ad": {
+      "handler": "FUN_0059e0f0",
+      "dispatcher": "FUN_0058bdd0",
+      "msg_param": "param_2",
+      "signature_line": 281334,
+      "body_start_line": 281336,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            281344,
+            281372
+          ]
+        }
+      ]
+    },
+    "0x01ae": {
+      "handler": "FUN_0059dc00",
+      "dispatcher": "FUN_0058bdd0",
+      "msg_param": "param_1",
+      "signature_line": 281135,
+      "body_start_line": 281137,
+      "observations": [
+        {
+          "offset": 20244,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            281138
+          ]
+        }
+      ]
+    },
+    "0x01af": {
+      "handler": "FUN_004bef80",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 143483,
+      "body_start_line": 143485,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            143502
+          ]
+        }
+      ]
+    },
+    "0x01b0": {
+      "handler": "FUN_004a9040",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 127671,
+      "body_start_line": 127673,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            127684
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            127685
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            127686
+          ]
+        }
+      ]
+    },
+    "0x01b1": {
+      "handler": "FUN_00564550",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 242718,
+      "body_start_line": 242720,
+      "observations": []
+    },
+    "0x01b2": {
+      "handler": "FUN_00564510",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 242700,
+      "body_start_line": 242702,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            242707
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            242707
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            242708
+          ]
+        }
+      ]
+    },
+    "0x01b3": {
+      "handler": "FUN_005642e0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 242621,
+      "body_start_line": 242623,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            242639,
+            242664
+          ]
+        }
+      ]
+    },
+    "0x01b4": {
+      "handler": "FUN_005a0890",
+      "dispatcher": "FUN_0058bdd0",
+      "msg_param": "param_2",
+      "signature_line": 283134,
+      "body_start_line": 283136,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            283148
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            283149
+          ]
+        }
+      ]
+    },
+    "0x01b6": {
+      "handler": "FUN_005a1730",
+      "dispatcher": "FUN_0058bdd0",
+      "msg_param": "param_2",
+      "signature_line": 283774,
+      "body_start_line": 283776,
+      "observations": []
+    },
+    "0x01b7": {
+      "handler": "FUN_005a0fb0",
+      "dispatcher": "FUN_0058bdd0",
+      "msg_param": "param_2",
+      "signature_line": 283416,
+      "body_start_line": 283418,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            283422,
+            283430
+          ]
+        }
+      ]
+    },
+    "0x01ba": {
+      "handler": "FUN_005a05a0",
+      "dispatcher": "FUN_0058bdd0",
+      "msg_param": "param_2",
+      "signature_line": 283063,
+      "body_start_line": 283065,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            283080
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            283081
+          ]
+        },
+        {
+          "offset": 60,
+          "size": 4,
+          "type": "i32",
+          "access": "pointer",
+          "lines": [
+            283088
+          ]
+        },
+        {
+          "offset": 100,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            283114
+          ]
+        }
+      ]
+    },
+    "0x0301": {
+      "handler": "FUN_0049ec60",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 120934,
+      "body_start_line": 120936,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            120968
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "f32",
+          "access": "deref",
+          "lines": [
+            120969
+          ]
+        }
+      ]
+    },
+    "0x0302": {
+      "handler": "FUN_0049fac0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 121388,
+      "body_start_line": 121390,
+      "observations": [
+        {
+          "offset": 30,
+          "size": 2,
+          "type": "i16",
+          "access": "deref",
+          "lines": [
+            121419
+          ]
+        }
+      ]
+    },
+    "0x0304": {
+      "handler": "FUN_0049eb70",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 120876,
+      "body_start_line": 120878,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            120898
+          ]
+        }
+      ]
+    },
+    "0x0305": {
+      "handler": "FUN_0049eb70",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 120876,
+      "body_start_line": 120878,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            120898
+          ]
+        }
+      ]
+    },
+    "0x0307": {
+      "handler": "FUN_0049fbc0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_3",
+      "signature_line": 121438,
+      "body_start_line": 121440,
+      "observations": []
+    },
+    "0x0310": {
+      "handler": "FUN_004a5e50",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 125535,
+      "body_start_line": 125537,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            125558
+          ]
+        }
+      ]
+    },
+    "0x0312": {
+      "handler": "FUN_004a6370",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_1",
+      "signature_line": 125772,
+      "body_start_line": 125774,
+      "observations": [
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            125778
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            125779
+          ]
+        },
+        {
+          "offset": 24,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            125780
+          ]
+        },
+        {
+          "offset": 28,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            125781
+          ]
+        }
+      ]
+    },
+    "0x0315": {
+      "handler": "FUN_004a63c0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 125793,
+      "body_start_line": 125795,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            125802
+          ]
+        },
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            125803
+          ]
+        }
+      ]
+    },
+    "0x0316": {
+      "handler": "FUN_004a64e0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_1",
+      "signature_line": 125838,
+      "body_start_line": 125840,
+      "observations": [
+        {
+          "offset": 148,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            125847
+          ]
+        },
+        {
+          "offset": 17364,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            125844,
+            125848
+          ]
+        },
+        {
+          "offset": 17384,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            125846
+          ]
+        }
+      ]
+    },
+    "0x0317": {
+      "handler": "FUN_004a6560",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 125859,
+      "body_start_line": 125861,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 2,
+          "type": "i16",
+          "access": "pointer",
+          "lines": [
+            125893
+          ]
+        },
+        {
+          "offset": 224,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            125929,
+            125932
+          ]
+        },
+        {
+          "offset": 224,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            125935
+          ]
+        },
+        {
+          "offset": 228,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            125928
+          ]
+        },
+        {
+          "offset": 228,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            125936
+          ]
+        },
+        {
+          "offset": 232,
+          "size": 1,
+          "type": "char",
+          "access": "deref",
+          "lines": [
+            125941
+          ]
+        },
+        {
+          "offset": 232,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            125946
+          ]
+        }
+      ]
+    },
+    "0x0318": {
+      "handler": "FUN_004a67c0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_1",
+      "signature_line": 125966,
+      "body_start_line": 125968,
+      "observations": [
+        {
+          "offset": 1692,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            125988
+          ]
+        },
+        {
+          "offset": 14992,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            125996,
+            125997
+          ]
+        },
+        {
+          "offset": 17368,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            125972
+          ]
+        },
+        {
+          "offset": 17372,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            125982
+          ]
+        },
+        {
+          "offset": 17376,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            125983
+          ]
+        },
+        {
+          "offset": 17380,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            125986
+          ]
+        },
+        {
+          "offset": 17392,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            125984
+          ]
+        },
+        {
+          "offset": 17396,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            125985
+          ]
+        }
+      ]
+    },
+    "0x0319": {
+      "handler": "FUN_004a68e0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 126009,
+      "body_start_line": 126011,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            126012
+          ]
+        }
+      ]
+    },
+    "0x031e": {
+      "handler": "FUN_004a7be0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_1",
+      "signature_line": 126927,
+      "body_start_line": 126929,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            126936
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            126948
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            126956
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            126950
+          ]
+        }
+      ]
+    },
+    "0x031f": {
+      "handler": "FUN_004a7b10",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 126901,
+      "body_start_line": 126903,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            126911
+          ]
+        },
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            126916
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            126916
+          ]
+        }
+      ]
+    },
+    "0x0320": {
+      "handler": "FUN_004a91c0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 127741,
+      "body_start_line": 127743,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            127787
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            127798
+          ]
+        },
+        {
+          "offset": 24,
+          "size": 4,
+          "type": "f32",
+          "access": "deref",
+          "lines": [
+            127799
+          ]
+        }
+      ]
+    },
+    "0x0321": {
+      "handler": "FUN_004ade20",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 131133,
+      "body_start_line": 131135,
+      "observations": []
+    },
+    "0x0322": {
+      "handler": "FUN_004ac9b0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 130237,
+      "body_start_line": 130239,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            130292,
+            130347,
+            130375
+          ]
+        },
+        {
+          "offset": 14,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            130293,
+            130348,
+            130376
+          ]
+        }
+      ]
+    },
+    "0x0326": {
+      "handler": "FUN_004ad360",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 130629,
+      "body_start_line": 130631,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "pointer",
+          "lines": [
+            130729
+          ]
+        },
+        {
+          "offset": 232,
+          "size": 1,
+          "type": "char",
+          "access": "deref",
+          "lines": [
+            130658
+          ]
+        }
+      ]
+    },
+    "0x0327": {
+      "handler": "FUN_004a8fa0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 127640,
+      "body_start_line": 127642,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            127650
+          ]
+        }
+      ]
+    },
+    "0x032e": {
+      "handler": "FUN_004a30f0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 123442,
+      "body_start_line": 123444,
+      "observations": []
+    },
+    "0x032f": {
+      "handler": "FUN_004a4eb0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 124776,
+      "body_start_line": 124778,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            124785
+          ]
+        }
+      ]
+    },
+    "0x0330": {
+      "handler": "FUN_004a4f20",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 124804,
+      "body_start_line": 124806,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            124807
+          ]
+        }
+      ]
+    },
+    "0x0331": {
+      "handler": "FUN_004a4a60",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 124561,
+      "body_start_line": 124563,
+      "observations": []
+    },
+    "0x0336": {
+      "handler": "FUN_004a5320",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 124979,
+      "body_start_line": 124981,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            125116
+          ]
+        },
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            124997,
+            125020,
+            125046
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            125022,
+            125026,
+            125118,
+            125122
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            125016,
+            125031
+          ]
+        }
+      ]
+    },
+    "0x0338": {
+      "handler": "FUN_004f7c10",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 172830,
+      "body_start_line": 172832,
+      "observations": []
+    },
+    "0x0339": {
+      "handler": "FUN_004adcf0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 131055,
+      "body_start_line": 131057,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            131069,
+            131083
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            131075
+          ]
+        }
+      ]
+    },
+    "0x033a": {
+      "handler": "FUN_004a52b0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_1",
+      "signature_line": 124953,
+      "body_start_line": 124955,
+      "observations": [
+        {
+          "offset": 260,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            124967
+          ]
+        },
+        {
+          "offset": 13144,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            124961
+          ]
+        },
+        {
+          "offset": 13196,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            124958
+          ]
+        },
+        {
+          "offset": 13200,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            124959
+          ]
+        }
+      ]
+    },
+    "0x033b": {
+      "handler": "FUN_004addc0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 131111,
+      "body_start_line": 131113,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            131117
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 2,
+          "type": "i16",
+          "access": "deref",
+          "lines": [
+            131121
+          ]
+        },
+        {
+          "offset": 18,
+          "size": 2,
+          "type": "i16",
+          "access": "deref",
+          "lines": [
+            131122
+          ]
+        }
+      ]
+    },
+    "0x033c": {
+      "handler": "FUN_004a4070",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 124110,
+      "body_start_line": 124112,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            124119
+          ]
+        },
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            124145,
+            124148
+          ]
+        }
+      ]
+    },
+    "0x033d": {
+      "handler": "FUN_004a5230",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 124920,
+      "body_start_line": 124922,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            124928,
+            124932,
+            124936,
+            124937
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 2,
+          "type": "u16",
+          "access": "pointer",
+          "lines": [
+            124934
+          ]
+        }
+      ]
+    },
+    "0x0340": {
+      "handler": "FUN_004a3810",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_1",
+      "signature_line": 123803,
+      "body_start_line": 123805,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            123817,
+            123819
+          ]
+        }
+      ]
+    },
+    "0x0341": {
+      "handler": "FUN_004b0d40",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 133384,
+      "body_start_line": 133386,
+      "observations": []
+    },
+    "0x0342": {
+      "handler": "FUN_004ace20",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 130426,
+      "body_start_line": 130428,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            130446
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            130445
+          ]
+        }
+      ]
+    },
+    "0x0348": {
+      "handler": "FUN_004af5d0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 132168,
+      "body_start_line": 132170,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            132181
+          ]
+        }
+      ]
+    },
+    "0x0349": {
+      "handler": "FUN_0049b290",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 118705,
+      "body_start_line": 118707,
+      "observations": [
+        {
+          "offset": 122,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            118795,
+            118796
+          ]
+        }
+      ]
+    },
+    "0x035e": {
+      "handler": "FUN_0049a140",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_1",
+      "signature_line": 118034,
+      "body_start_line": 118036,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            118096
+          ]
+        },
+        {
+          "offset": 14,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            118106
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            118107
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            118081
+          ]
+        },
+        {
+          "offset": 22,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            118082
+          ]
+        },
+        {
+          "offset": 24,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            118083
+          ]
+        },
+        {
+          "offset": 26,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            118084
+          ]
+        }
+      ]
+    },
+    "0x035f": {
+      "handler": "FUN_004b9770",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 139811,
+      "body_start_line": 139813,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            139822
+          ]
+        }
+      ]
+    },
+    "0x0362": {
+      "handler": "FUN_00598690",
+      "dispatcher": "FUN_0058bdd0",
+      "msg_param": "param_2",
+      "signature_line": 277768,
+      "body_start_line": 277770,
+      "observations": []
+    },
+    "0x0363": {
+      "handler": "FUN_00598fb0",
+      "dispatcher": "FUN_0058bdd0",
+      "msg_param": "param_2",
+      "signature_line": 278096,
+      "body_start_line": 278098,
+      "observations": []
+    },
+    "0x0364": {
+      "handler": "FUN_0059b740",
+      "dispatcher": "FUN_0058bdd0",
+      "msg_param": "param_2",
+      "signature_line": 279687,
+      "body_start_line": 279689,
+      "observations": [
+        {
+          "offset": 28,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            279731
+          ]
+        }
+      ]
+    },
+    "0x038c": {
+      "handler": "FUN_004ba5e0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 140326,
+      "body_start_line": 140328,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            140342
+          ]
+        }
+      ]
+    },
+    "0x038d": {
+      "handler": "FUN_0059aa20",
+      "dispatcher": "FUN_0058bdd0",
+      "msg_param": "param_2",
+      "signature_line": 279150,
+      "body_start_line": 279152,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 1,
+          "type": "char",
+          "access": "pointer",
+          "lines": [
+            279177
+          ]
+        },
+        {
+          "offset": 28,
+          "size": 2,
+          "type": "i16",
+          "access": "deref",
+          "lines": [
+            279173
+          ]
+        }
+      ]
+    },
+    "0x038e": {
+      "handler": "FUN_0059a8a0",
+      "dispatcher": "FUN_0058bdd0",
+      "msg_param": "param_2",
+      "signature_line": 279062,
+      "body_start_line": 279064,
+      "observations": [
+        {
+          "offset": 132,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            279080
+          ]
+        },
+        {
+          "offset": 134,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            279086
+          ]
+        }
+      ]
+    },
+    "0x038f": {
+      "handler": "FUN_0059ab40",
+      "dispatcher": "FUN_0058bdd0",
+      "msg_param": "param_2",
+      "signature_line": 279211,
+      "body_start_line": 279213,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            279229
+          ]
+        },
+        {
+          "offset": 14,
+          "size": 1,
+          "type": "char",
+          "access": "deref",
+          "lines": [
+            279218
+          ]
+        },
+        {
+          "offset": 15,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            279219
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            279222
+          ]
+        },
+        {
+          "offset": 17,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            279225
+          ]
+        }
+      ]
+    },
+    "0x0390": {
+      "handler": "FUN_0059a6e0",
+      "dispatcher": "FUN_0058bdd0",
+      "msg_param": "param_2",
+      "signature_line": 278977,
+      "body_start_line": 278979,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 1,
+          "type": "char",
+          "access": "deref",
+          "lines": [
+            278985
+          ]
+        },
+        {
+          "offset": 13,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            278986
+          ]
+        },
+        {
+          "offset": 14,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            278989
+          ]
+        },
+        {
+          "offset": 15,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            278992
+          ]
+        }
+      ]
+    },
+    "0x0394": {
+      "handler": "FUN_005a1de0",
+      "dispatcher": "FUN_0058bdd0",
+      "msg_param": "param_2",
+      "signature_line": 284083,
+      "body_start_line": 284085,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            284101
+          ]
+        },
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            284099
+          ]
+        }
+      ]
+    },
+    "0x0395": {
+      "handler": "FUN_0058c5b0",
+      "dispatcher": "FUN_0058bdd0",
+      "msg_param": "param_2",
+      "signature_line": 270798,
+      "body_start_line": 270800,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            270803
+          ]
+        }
+      ]
+    },
+    "0x039e": {
+      "handler": "FUN_004c5100",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 147782,
+      "body_start_line": 147784,
+      "observations": []
+    },
+    "0x039f": {
+      "handler": "FUN_004c5230",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 147826,
+      "body_start_line": 147828,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 2,
+          "type": "i16",
+          "access": "deref",
+          "lines": [
+            147859
+          ]
+        }
+      ]
+    },
+    "0x03a0": {
+      "handler": "FUN_004bccc0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 141965,
+      "body_start_line": 141967,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            141980,
+            141997
+          ]
+        }
+      ]
+    },
+    "0x03a3": {
+      "handler": "FUN_0047e7b0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_1",
+      "signature_line": 100565,
+      "body_start_line": 100567,
+      "observations": []
+    },
+    "0x03a4": {
+      "handler": "FUN_004bbc50",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 141269,
+      "body_start_line": 141271,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            141299
+          ]
+        }
+      ]
+    },
+    "0x03a5": {
+      "handler": "FUN_0057e120",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 260072,
+      "body_start_line": 260074,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            260094,
+            260098
+          ]
+        },
+        {
+          "offset": 13,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            260086,
+            260088
+          ]
+        },
+        {
+          "offset": 14,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            260089,
+            260090
+          ]
+        },
+        {
+          "offset": 15,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            260089,
+            260091
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            260088,
+            260092
+          ]
+        }
+      ]
+    },
+    "0x03a6": {
+      "handler": "FUN_0057df30",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 259941,
+      "body_start_line": 259943,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 1,
+          "type": "char",
+          "access": "pointer",
+          "lines": [
+            259966
+          ]
+        }
+      ]
+    },
+    "0x03a8": {
+      "handler": "FUN_0057e4d0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_1",
+      "signature_line": 260190,
+      "body_start_line": 260192,
+      "observations": [
+        {
+          "offset": 17904,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            260204
+          ]
+        }
+      ]
+    },
+    "0x03aa": {
+      "handler": "FUN_00564de0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 243109,
+      "body_start_line": 243111,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            243115
+          ]
+        }
+      ]
+    },
+    "0x03ad": {
+      "handler": "FUN_005895f0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 267979,
+      "body_start_line": 267981,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            267989
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 8,
+          "type": "u64",
+          "access": "deref",
+          "lines": [
+            267990
+          ]
+        },
+        {
+          "offset": 24,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            267991
+          ]
+        },
+        {
+          "offset": 26,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            267992
+          ]
+        },
+        {
+          "offset": 27,
+          "size": 1,
+          "type": "char",
+          "access": "deref",
+          "lines": [
+            267988
+          ]
+        }
+      ]
+    },
+    "0x03b4": {
+      "handler": "FUN_005a0420",
+      "dispatcher": "FUN_0058bdd0",
+      "msg_param": "param_2",
+      "signature_line": 282994,
+      "body_start_line": 282996,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            283012,
+            283014,
+            283016
+          ]
+        }
+      ]
+    },
+    "0x082f": {
+      "handler": "FUN_0059d9c0",
+      "dispatcher": "FUN_0058bdd0",
+      "msg_param": "param_2",
+      "signature_line": 281029,
+      "body_start_line": 281031,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            281050
+          ]
+        },
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            281068
+          ]
+        }
+      ]
+    },
+    "0x0901": {
+      "handler": "FUN_004a2ad0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 123195,
+      "body_start_line": 123197,
+      "observations": []
+    },
+    "0x0902": {
+      "handler": "FUN_00564bc0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 243010,
+      "body_start_line": 243012,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            243022
+          ]
+        }
+      ]
+    },
+    "0x0911": {
+      "handler": "FUN_004b3500",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_1",
+      "signature_line": 135246,
+      "body_start_line": 135248,
+      "observations": []
+    },
+    "0x091a": {
+      "handler": "FUN_004b3ba0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 135557,
+      "body_start_line": 135559,
+      "observations": []
+    },
+    "0x0932": {
+      "handler": "FUN_004b0fc0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 133521,
+      "body_start_line": 133523,
+      "observations": []
+    },
+    "0x0936": {
+      "handler": "FUN_004ae130",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 131254,
+      "body_start_line": 131256,
+      "observations": [
+        {
+          "offset": 23,
+          "size": 2,
+          "type": "i16",
+          "access": "deref",
+          "lines": [
+            131365
+          ]
+        },
+        {
+          "offset": 25,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            131340
+          ]
+        },
+        {
+          "offset": 31,
+          "size": 1,
+          "type": "char",
+          "access": "deref",
+          "lines": [
+            131324
+          ]
+        },
+        {
+          "offset": 38,
+          "size": 1,
+          "type": "char",
+          "access": "deref",
+          "lines": [
+            131298
+          ]
+        }
+      ]
+    },
+    "0x0938": {
+      "handler": "FUN_004b3ee0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 135685,
+      "body_start_line": 135687,
+      "observations": []
+    },
+    "0x0953": {
+      "handler": "FUN_004ae7b0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 131507,
+      "body_start_line": 131509,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            131544
+          ]
+        }
+      ]
+    },
+    "0x0954": {
+      "handler": "FUN_004b3670",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_1",
+      "signature_line": 135334,
+      "body_start_line": 135336,
+      "observations": []
+    },
+    "0x0965": {
+      "handler": "FUN_004afd50",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 132511,
+      "body_start_line": 132513,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            132530
+          ]
+        },
+        {
+          "offset": 15,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            132542
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 1,
+          "type": "char",
+          "access": "pointer",
+          "lines": [
+            132531
+          ]
+        },
+        {
+          "offset": 34,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            132545
+          ]
+        },
+        {
+          "offset": 36,
+          "size": 1,
+          "type": "char",
+          "access": "pointer",
+          "lines": [
+            132551
+          ]
+        },
+        {
+          "offset": 70,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            132552
+          ]
+        },
+        {
+          "offset": 72,
+          "size": 1,
+          "type": "char",
+          "access": "pointer",
+          "lines": [
+            132561
+          ]
+        },
+        {
+          "offset": 106,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            132553
+          ]
+        },
+        {
+          "offset": 108,
+          "size": 1,
+          "type": "char",
+          "access": "pointer",
+          "lines": [
+            132568
+          ]
+        },
+        {
+          "offset": 142,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            132554
+          ]
+        },
+        {
+          "offset": 144,
+          "size": 1,
+          "type": "char",
+          "access": "pointer",
+          "lines": [
+            132592
+          ]
+        },
+        {
+          "offset": 182,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            132606
+          ]
+        },
+        {
+          "offset": 184,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            132535
+          ]
+        },
+        {
+          "offset": 186,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            132536
+          ]
+        },
+        {
+          "offset": 188,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            132597
+          ]
+        },
+        {
+          "offset": 190,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            132593,
+            132598
+          ]
+        },
+        {
+          "offset": 192,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            132595,
+            132599
+          ]
+        },
+        {
+          "offset": 194,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            132596,
+            132600
+          ]
+        },
+        {
+          "offset": 196,
+          "size": 1,
+          "type": "char",
+          "access": "pointer",
+          "lines": [
+            132577
+          ]
+        },
+        {
+          "offset": 276,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            132537
+          ]
+        },
+        {
+          "offset": 280,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            132538
+          ]
+        },
+        {
+          "offset": 281,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            132539
+          ]
+        },
+        {
+          "offset": 282,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            132540
+          ]
+        },
+        {
+          "offset": 283,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            132541
+          ]
+        },
+        {
+          "offset": 284,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            132601
+          ]
+        },
+        {
+          "offset": 284,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            132543
+          ]
+        },
+        {
+          "offset": 285,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            132602
+          ]
+        },
+        {
+          "offset": 286,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            132603
+          ]
+        },
+        {
+          "offset": 287,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            132604
+          ]
+        },
+        {
+          "offset": 288,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            132544,
+            132605
+          ]
+        },
+        {
+          "offset": 420,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            132626
+          ]
+        },
+        {
+          "offset": 424,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            132625
+          ]
+        },
+        {
+          "offset": 425,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            132627
+          ]
+        },
+        {
+          "offset": 428,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            132631
+          ]
+        },
+        {
+          "offset": 432,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            132628
+          ]
+        },
+        {
+          "offset": 436,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            132629
+          ]
+        },
+        {
+          "offset": 440,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            132630
+          ]
+        },
+        {
+          "offset": 444,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            132638
+          ]
+        },
+        {
+          "offset": 448,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            132635
+          ]
+        },
+        {
+          "offset": 452,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            132636
+          ]
+        },
+        {
+          "offset": 456,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            132637
+          ]
+        }
+      ]
+    },
+    "0x0966": {
+      "handler": "FUN_004b1530",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 133787,
+      "body_start_line": 133789,
+      "observations": []
+    },
+    "0x0969": {
+      "handler": "FUN_004b0140",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 132750,
+      "body_start_line": 132752,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            132772
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            132774
+          ]
+        }
+      ]
+    },
+    "0x096a": {
+      "handler": "FUN_004b0270",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 132814,
+      "body_start_line": 132816,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            132835
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            132846
+          ]
+        }
+      ]
+    },
+    "0x097c": {
+      "handler": "FUN_004b03c0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 132878,
+      "body_start_line": 132880,
+      "observations": [
+        {
+          "offset": 26,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            132896
+          ]
+        }
+      ]
+    },
+    "0x097f": {
+      "handler": "FUN_004b0040",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 132656,
+      "body_start_line": 132658,
+      "observations": []
+    },
+    "0x0d18": {
+      "handler": "FUN_004b0c70",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 133350,
+      "body_start_line": 133352,
+      "observations": [
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            133366,
+            133369
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            133366,
+            133370
+          ]
+        }
+      ]
+    },
+    "0x0d1e": {
+      "handler": "FUN_004b0b10",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 133264,
+      "body_start_line": 133266,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            133296
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            133276
+          ]
+        }
+      ]
+    },
+    "0x0d23": {
+      "handler": "FUN_004b0ff0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 133540,
+      "body_start_line": 133542,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            133574
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            133580,
+            133581
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            133688
+          ]
+        },
+        {
+          "offset": 26,
+          "size": 1,
+          "type": "char",
+          "access": "deref",
+          "lines": [
+            133678
+          ]
+        },
+        {
+          "offset": 26,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            133689
+          ]
+        }
+      ]
+    },
+    "0x0d58": {
+      "handler": "FUN_004b0f90",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_1",
+      "signature_line": 133497,
+      "body_start_line": 133499,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "pointer",
+          "lines": [
+            133504
+          ]
+        }
+      ]
+    },
+    "0x0d5e": {
+      "handler": "FUN_004b2650",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 134580,
+      "body_start_line": 134582,
+      "observations": [
+        {
+          "offset": 14,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            134618
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            134620,
+            134629,
+            134641
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            134606,
+            134681
+          ]
+        }
+      ]
+    },
+    "0x0d67": {
+      "handler": "FUN_004b17a0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_1",
+      "signature_line": 133870,
+      "body_start_line": 133872,
+      "observations": []
+    },
+    "0x0d68": {
+      "handler": "FUN_004b1900",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_1",
+      "signature_line": 133924,
+      "body_start_line": 133926,
+      "observations": []
+    },
+    "0x0f10": {
+      "handler": "FUN_004b0e40",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 133439,
+      "body_start_line": 133441,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            133447
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            133448
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            133449
+          ]
+        }
+      ]
+    },
+    "0x0f12": {
+      "handler": "FUN_004b3550",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 135275,
+      "body_start_line": 135277,
+      "observations": []
+    },
+    "0x0f14": {
+      "handler": "FUN_004b3650",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_1",
+      "signature_line": 135321,
+      "body_start_line": 135323,
+      "observations": []
+    },
+    "0x0f1b": {
+      "handler": "FUN_004b0500",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 132926,
+      "body_start_line": 132928,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            132946
+          ]
+        }
+      ]
+    },
+    "0x0f1c": {
+      "handler": "FUN_004b07c0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 133098,
+      "body_start_line": 133100,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            133106,
+            133109
+          ]
+        }
+      ]
+    },
+    "0x0f1d": {
+      "handler": "FUN_004b0970",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 133191,
+      "body_start_line": 133193,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            133210
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            133221
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            133210,
+            133212,
+            133225
+          ]
+        }
+      ]
+    },
+    "0x0f1f": {
+      "handler": "FUN_004b0bc0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 133307,
+      "body_start_line": 133309,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            133339
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            133319
+          ]
+        }
+      ]
+    },
+    "0x0f20": {
+      "handler": "FUN_004b0880",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_1",
+      "signature_line": 133136,
+      "body_start_line": 133138,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "u32",
+          "access": "pointer",
+          "lines": [
+            133145
+          ]
+        }
+      ]
+    },
+    "0x0f21": {
+      "handler": "FUN_004b08d0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 133165,
+      "body_start_line": 133167,
+      "observations": [
+        {
+          "offset": 50,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            133174
+          ]
+        }
+      ]
+    },
+    "0x0f22": {
+      "handler": "FUN_004b1420",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 133702,
+      "body_start_line": 133704,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            133714
+          ]
+        },
+        {
+          "offset": 13,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            133717
+          ]
+        },
+        {
+          "offset": 14,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            133720
+          ]
+        },
+        {
+          "offset": 15,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            133723
+          ]
+        }
+      ]
+    },
+    "0x0f2b": {
+      "handler": "FUN_004b3f80",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 135777,
+      "body_start_line": 135779,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            135784,
+            135788,
+            135792,
+            135796,
+            135804,
+            135808,
+            135812,
+            135816,
+            135824,
+            135828
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            135785,
+            135789,
+            135793,
+            135797,
+            135805,
+            135809,
+            135813,
+            135817,
+            135825,
+            135829
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            135782
+          ]
+        },
+        {
+          "offset": 24,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            135786,
+            135790,
+            135794,
+            135798,
+            135806,
+            135810,
+            135814,
+            135818,
+            135826,
+            135830
+          ]
+        }
+      ]
+    },
+    "0x0f2c": {
+      "handler": "FUN_004b4080",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 135843,
+      "body_start_line": 135845,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            135850,
+            135856
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            135851
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            135852
+          ]
+        }
+      ]
+    },
+    "0x0f2e": {
+      "handler": "FUN_004b07c0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 133098,
+      "body_start_line": 133100,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            133106,
+            133109
+          ]
+        }
+      ]
+    },
+    "0x0f2f": {
+      "handler": "FUN_004b0f20",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_1",
+      "signature_line": 133473,
+      "body_start_line": 133475,
+      "observations": [
+        {
+          "offset": 13104,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            133480
+          ]
+        },
+        {
+          "offset": 13128,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            133482
+          ]
+        }
+      ]
+    },
+    "0x0f31": {
+      "handler": "FUN_004b3f30",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 135737,
+      "body_start_line": 135739,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 8,
+          "type": "u64",
+          "access": "deref",
+          "lines": [
+            135765
+          ]
+        }
+      ]
+    },
+    "0x0f5b": {
+      "handler": "FUN_004b25e0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 134548,
+      "body_start_line": 134550,
+      "observations": []
+    },
+    "0x0f5f": {
+      "handler": "FUN_004b1b70",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_1",
+      "signature_line": 134037,
+      "body_start_line": 134039,
+      "observations": []
+    },
+    "0x0f62": {
+      "handler": "FUN_004b2570",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_1",
+      "signature_line": 134517,
+      "body_start_line": 134519,
+      "observations": []
+    },
+    "0x0f6f": {
+      "handler": "FUN_004c4b10",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 147478,
+      "body_start_line": 147480,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 1,
+          "type": "char",
+          "access": "pointer",
+          "lines": [
+            147572
+          ]
+        },
+        {
+          "offset": 28,
+          "size": 1,
+          "type": "char",
+          "access": "deref",
+          "lines": [
+            147569
+          ]
+        },
+        {
+          "offset": 28,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            147550
+          ]
+        },
+        {
+          "offset": 32,
+          "size": 2,
+          "type": "i16",
+          "access": "deref",
+          "lines": [
+            147570
+          ]
+        },
+        {
+          "offset": 56,
+          "size": 1,
+          "type": "char",
+          "access": "pointer",
+          "lines": [
+            147543
+          ]
+        }
+      ]
+    },
+    "0x0f71": {
+      "handler": "FUN_0059d2b0",
+      "dispatcher": "FUN_0058bdd0",
+      "msg_param": "param_2",
+      "signature_line": 280808,
+      "body_start_line": 280810,
+      "observations": [
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            280875
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            280877,
+            280995,
+            281001,
+            281014
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            280889
+          ]
+        }
+      ]
+    },
+    "0x0f75": {
+      "handler": "FUN_0059e560",
+      "dispatcher": "FUN_0058bdd0",
+      "msg_param": "param_1",
+      "signature_line": 281524,
+      "body_start_line": 281526,
+      "observations": [
+        {
+          "offset": 20244,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            281531
+          ]
+        },
+        {
+          "offset": 20256,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            281532
+          ]
+        },
+        {
+          "offset": 21300,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            281530
+          ]
+        }
+      ]
+    },
+    "0x0f7a": {
+      "handler": "FUN_005a2780",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_1",
+      "signature_line": 284476,
+      "body_start_line": 284478,
+      "observations": [
+        {
+          "offset": 16,
+          "size": 1,
+          "type": "char",
+          "access": "deref",
+          "lines": [
+            284485
+          ]
+        },
+        {
+          "offset": 18,
+          "size": 2,
+          "type": "i16",
+          "access": "deref",
+          "lines": [
+            284484
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 1,
+          "type": "char",
+          "access": "deref",
+          "lines": [
+            284488
+          ]
+        }
+      ]
+    },
+    "0x0f7c": {
+      "handler": "FUN_004bece0",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 143334,
+      "body_start_line": 143336,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            143343
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            143362
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            143345,
+            143351,
+            143356
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            143363,
+            143365,
+            143371,
+            143399
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            143345,
+            143351
+          ]
+        },
+        {
+          "offset": 24,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            143346
+          ]
+        },
+        {
+          "offset": 28,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            143346
+          ]
+        },
+        {
+          "offset": 32,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            143347,
+            143352
+          ]
+        }
+      ]
+    },
+    "0x0f7d": {
+      "handler": "FUN_004bec70",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_1",
+      "signature_line": 143306,
+      "body_start_line": 143308,
+      "observations": []
+    },
+    "0x0f81": {
+      "handler": "FUN_004bee30",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 143416,
+      "body_start_line": 143418,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            143422
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            143426,
+            143435
+          ]
+        }
+      ]
+    },
+    "0x0f86": {
+      "handler": "FUN_004a0440",
+      "dispatcher": "FUN_004bfc40",
+      "msg_param": "param_2",
+      "signature_line": 121737,
+      "body_start_line": 121739,
+      "observations": [
+        {
+          "offset": 12,
+          "size": 1,
+          "type": "char",
+          "access": "deref",
+          "lines": [
+            121814,
+            121817,
+            121819,
+            121821,
+            121825,
+            121845,
+            121946,
+            121983,
+            122240,
+            122243,
+            122254
+          ]
+        },
+        {
+          "offset": 12,
+          "size": 1,
+          "type": "u8",
+          "access": "deref",
+          "lines": [
+            121885
+          ]
+        },
+        {
+          "offset": 14,
+          "size": 2,
+          "type": "i16",
+          "access": "deref",
+          "lines": [
+            121994
+          ]
+        },
+        {
+          "offset": 14,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            121847,
+            121905
+          ]
+        },
+        {
+          "offset": 16,
+          "size": 2,
+          "type": "i16",
+          "access": "deref",
+          "lines": [
+            122079,
+            122081,
+            122166,
+            122183,
+            122200
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 4,
+          "type": "i32",
+          "access": "deref",
+          "lines": [
+            121809
+          ]
+        },
+        {
+          "offset": 20,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            121938,
+            121942,
+            121949
+          ]
+        },
+        {
+          "offset": 24,
+          "size": 1,
+          "type": "u8",
+          "access": "pointer",
+          "lines": [
+            121842,
+            121999
+          ]
+        },
+        {
+          "offset": 24,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            122083,
+            122133,
+            122163,
+            122185
+          ]
+        },
+        {
+          "offset": 28,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            122134
+          ]
+        },
+        {
+          "offset": 32,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            122135
+          ]
+        },
+        {
+          "offset": 36,
+          "size": 4,
+          "type": "u32",
+          "access": "deref",
+          "lines": [
+            122136
+          ]
+        },
+        {
+          "offset": 38,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            121800
+          ]
+        },
+        {
+          "offset": 40,
+          "size": 1,
+          "type": "char",
+          "access": "pointer",
+          "lines": [
+            121799,
+            121875,
+            121969
+          ]
+        },
+        {
+          "offset": 166,
+          "size": 2,
+          "type": "u16",
+          "access": "deref",
+          "lines": [
+            121808
+          ]
+        }
+      ]
+    }
+  },
+  "missing_handlers": [
+    {
+      "opcode": "0x0f60",
+      "handler": "FUN_004b1a40"
+    },
+    {
+      "opcode": "0x0f7e",
+      "handler": "FUN_004b0640"
+    }
+  ]
+}
