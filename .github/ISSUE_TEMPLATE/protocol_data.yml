@@ -1,0 +1,42 @@
+name: Protocol Data Question / Correction
+description: Report a wrong opcode, field, size, direction, or missing packet layout
+title: "[Protocol/Data]: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do **not** upload copyrighted game files, decompiled source, or key tables. Describe the evidence, affected artifact hash, and sanitized results only.
+  - type: input
+    id: opcode
+    attributes:
+      label: Opcode and Direction
+      description: Use hexadecimal, for example `0x0F86` S2C or `0x0086` C2S.
+      placeholder: "0x0F86 S2C"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and Observed Difference
+      description: Cite artifact hashes, offset reads, or reference layout names. Do not attach game files.
+    validations:
+      required: true
+  - type: dropdown
+    id: layer
+    attributes:
+      label: Evidence Layer
+      options:
+        - Client direct read or handler behavior
+        - Reference layout (C++ or Delphi)
+        - Curated field name or semantics
+        - Direction / dispatch route
+        - Documentation or presentation issue
+    validations:
+      required: true
+  - type: textarea
+    id: artifact
+    attributes:
+      label: Artifact Hash or Provenance
+      description: SHA-256 of the executable or decompiled artifact you checked, if available. Do not include local paths.
+      render: text

@@ -1,0 +1,37 @@
+name: Bug Report
+description: Report a broken link, generator error, validator bug, or incorrect page rendering
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do **not** attach copyrighted game files, binaries, decompiled source, or local paths. Use synthetic inputs, sanitized command output, or a few header bytes instead.
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What happened and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to Reproduce
+      description: Exact command and sanitized output. Remove any local paths before posting.
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      description: OS, Python version, and atlas commit or version.
+      placeholder: "Windows 11, Python 3.12, v0.2.0"
+    validations:
+      required: true
+  - type: textarea
+    id: checks
+    attributes:
+      label: Verification Output
+      description: Output of `python tools/atlas.py verify` and the relevant test, if available.
+      render: text

@@ -1,5 +1,6 @@
 # AIKA Protocol Atlas
 
+[![CI](https://github.com/openaikaonline/aika-protocol-atlas/actions/workflows/ci.yml/badge.svg)](https://github.com/openaikaonline/aika-protocol-atlas/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/)
 [![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](LICENSE-MIT)
 [![Data: Markdown + JSON](https://img.shields.io/badge/data-Markdown%20%2B%20JSON-2f6f4e.svg)](docs/INDEX.md)
